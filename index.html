@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>The Velvet Green | Garden venue, East Legon</title>
+<meta name="description" content="The Velvet Green, an outdoor event garden with an open-air pergola in East Legon, Accra. Up to 400 guests. Check the booking fee for your date.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Questrial&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+:root{--v:#0c4024;--d:#072a17;--gold:#b98a4e;--lg:#f0c78c;--ivory:#faf7f0;--ink:#18261d}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font:400 18px/1.6 Questrial,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}a{color:inherit}
+h1,h2,h3{font-weight:400;line-height:1.12;margin:0;letter-spacing:.01em;text-wrap:balance}
+em{font-family:Parisienne,cursive;font-style:normal;font-weight:400;color:#8a6430}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.w{width:min(1140px,100% - 40px);margin:auto}
+/* the V of the logo hangs from the top and opens the menu */
+.vee{position:fixed;top:0;left:50%;margin-left:-50px;width:100px;height:84px;z-index:20;border:0;padding:0 0 26px;cursor:pointer;background:linear-gradient(#0c4024,#0c4024) 0 0/100% 100%;clip-path:polygon(0 0,100% 0,50% 100%);color:#f6dcb0;font:400 14px Questrial,sans-serif;letter-spacing:.06em}
+.vw{position:fixed;top:0;left:0;right:0;z-index:20;height:0;filter:drop-shadow(0 0 1px #f0c78c) drop-shadow(0 0 2px #f0c78c) drop-shadow(0 4px 6px #0008)}.vee:focus-visible{outline:0;color:#fff;text-decoration:underline}
+.sheet{position:fixed;inset:0;z-index:15;background:repeating-linear-gradient(90deg,#0c4024 0 26px,#0a371f 38px,#114d2c 64px,#0c4024 76px);color:#fff;display:grid;place-content:center;gap:14px;text-align:center;transform:translateY(-101%);visibility:hidden;transition:transform .45s,visibility .45s}
+.sheet.o{transform:none;visibility:visible}.sheet a{font-size:34px;text-decoration:none;padding:6px 20px}.sheet a:hover{color:var(--lg)}
+/* hero: one tall photo in the middle, the sentence on both sides */
+.hero{position:relative;overflow:hidden;background:radial-gradient(700px 500px at 50% 30%,#fff,transparent),linear-gradient(#eef3e8,var(--ivory));padding:0 0 50px}
+.hero .g{display:grid;grid-template-columns:1fr minmax(0,440px) 1fr;gap:44px;align-items:center;width:min(1300px,100% - 40px);margin:auto}
+.hero .ph{width:100%;height:min(92vh,700px);object-fit:cover;object-position:50% 62%;border-radius:0 0 220px 220px}
+.hero .l{text-align:right}.hero .logo{width:190px;margin:0 0 34px auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.hero .a,.hero .b{font-size:clamp(40px,4.6vw,66px);line-height:1.08;display:block;color:var(--v)}
+.hero em{font-size:1.2em;line-height:1}.hero p{margin:18px 0 26px;max-width:19em}
+.btn{display:inline-block;border:0;cursor:pointer;font:400 18px/1.2 Questrial,sans-serif;text-decoration:none;background:var(--v);color:#fff;padding:18px 30px;border-radius:40px 40px 40px 0}
+.btn:hover{background:#145c35}.leaf{position:absolute;top:0;width:310px;height:auto;pointer-events:none}.leaf.r{right:0;transform:scaleX(-1)}.leaf.x{left:0}
+/* fee finder on velvet drapes */
+.fee{background:repeating-linear-gradient(90deg,#0c4024 0 26px,#093519 40px,#125030 66px,#0c4024 80px);color:#fff;padding:96px 0}
+.fee h2{font-size:clamp(36px,4.6vw,58px);text-align:center}.fee h2 em{color:var(--lg);font-size:1.15em}
+.card{margin:42px auto 0;max-width:900px;background:#fffdf8;color:var(--ink);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);border-radius:4px;box-shadow:0 30px 60px #0005}
+.card .q{padding:38px 36px}.card .r{padding:38px 36px;background:#f3ead9;display:flex;flex-direction:column;justify-content:center}
+.card label{display:block;font-size:17px;margin-bottom:26px}.card input[type=date]{display:block;width:100%;height:54px;margin-top:8px;font:400 18px Questrial,sans-serif;padding:0 14px;border:1px solid #97876b;border-radius:4px;background:#fff;color:var(--ink)}
+.card output{font-size:30px;color:var(--v);float:right;line-height:1}.card input[type=range]{width:100%;accent-color:#8f6a38;height:34px;margin:8px 0 0}
+.ch{display:flex;gap:4px;height:34px;margin-top:6px}.ch svg{flex:1;min-width:0;fill:none;stroke:#cdbfa6;stroke-width:2.4;transition:stroke .2s}.ch svg.on{stroke:var(--v)}
+.r .n{font-size:clamp(42px,5vw,58px);line-height:1.05;color:var(--v)}.r p{margin:6px 0}.r .nt{font-size:16px;color:#574a35}.r .btn{margin-top:20px;text-align:center}
+.er{color:#9c160c;min-height:1.5em;margin:4px 0 0!important}
+/* the two spaces */
+.sp{padding:100px 0;background:radial-gradient(circle,#0c402412 1.5px,transparent 2px) 0 0/26px 26px,var(--ivory)}
+.sp h2,.set h2,.say h2{font-size:clamp(36px,4.6vw,58px);color:var(--v)}
+.sp .g{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:34px;margin-top:36px;align-items:end}
+.sp figure{margin:0}.sp img{width:100%;border-radius:120px 0 0 0}.sp figure+figure img{border-radius:0 80px 0 0}
+.sp figcaption{padding-top:14px}.sp b{font-weight:400;font-size:34px;color:var(--v);display:block;line-height:1.2}.sp figure+figure b{font-size:27px}
+.inc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:50px;border-top:1px solid #cdb98f;margin-top:64px;padding-top:34px}.inc h3{font-size:34px;color:var(--v)}
+.inc ul{margin:0;padding:0;list-style:none;columns:2;column-gap:40px}.inc li{padding:7px 0 7px 28px;break-inside:avoid;position:relative}
+.inc li:before{content:"";position:absolute;left:0;top:17px;width:15px;height:12px;background:linear-gradient(90deg,#8f6a38,#e2b678);clip-path:polygon(0 0,100% 0,50% 100%)}
+/* set it your way: a garland you slide */
+.set{padding:90px 0;background:linear-gradient(#e3ecdc,#f3f5ea);overflow:hidden}
+.rail{display:flex;gap:26px;overflow-x:auto;padding:54px max(20px,calc(50vw - 570px)) 30px;scroll-snap-type:x proximity;position:relative}
+.rail figure{flex:none;width:340px;margin:0;scroll-snap-align:center;position:relative}.rail figure:nth-child(1){width:430px}
+.rail figure:before{content:"";position:absolute;left:50%;top:-30px;height:34px;width:2px;background:#8f6a38}
+.rail img{width:100%;height:470px;object-fit:cover;border-radius:170px 170px 4px 4px}.rail figure:nth-child(1) img{border-radius:215px 215px 4px 4px}
+/* place cards */
+.say{padding:100px 0;background:linear-gradient(90deg,transparent 49.8%,#e7dcc6 49.8% 50.2%,transparent 50.2%) 0 0/120px 100%,#fbf6ec}
+.tent{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:30px;margin-top:34px;align-items:end}.tent>div{display:grid;gap:30px}
+blockquote{margin:0;background:#fff;padding:34px 32px 24px;border-top:16px solid #efe4cd;box-shadow:0 14px 24px #4a3a1a2e;text-align:center}
+blockquote p{margin:0;font-size:20px}.tent>blockquote p{font-size:clamp(25px,2.9vw,36px);line-height:1.35}blockquote footer{font-family:Parisienne,cursive;font-size:27px;color:#80602f;margin-top:10px}
+/* gate */
+.end{background:var(--d);color:#fff;position:relative;overflow:hidden;padding:110px 0 70px;text-align:center}
+.end h2{font-size:clamp(36px,4.8vw,60px)}.end .num{display:inline-block;font-size:clamp(46px,6vw,76px);line-height:1.1;text-decoration:none;color:var(--lg);margin:18px 0}.end p{margin:6px 0}
+.end .btn{background:var(--lg);color:#1d1405;margin:26px 8px 0}.end .btn.s{background:none;color:#fff;box-shadow:inset 0 0 0 1px #fff9}
+.row{display:flex;justify-content:center;gap:0;position:absolute;left:0;right:0;top:0;height:56px;background:radial-gradient(ellipse at 50% -90%,transparent 70%,#8f6a3855 70.5% 71.5%,transparent 72%) 0 0/180px 56px}
+.row:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90px 34px,#ffe0a8 0 5px,#ffe0a833 6px 13px,transparent 14px) 0 0/180px 56px}
+@media(max-width:820px){
+.hero .g{grid-template-columns:1fr;gap:18px;width:100%}.hero .m{order:1}.hero .l{order:2;text-align:center}.hero .rr{order:3;text-align:center;padding:0 20px}.hero .ph{height:50vh;border-radius:0 0 50% 50%/0 0 90px 90px}
+.hero .logo{width:104px;margin:0 auto 4px}.hero .a,.hero .b{font-size:40px}.hero p{margin:10px auto 16px}.hero .g{gap:0}.hero .m{margin-bottom:12px}.leaf{display:none}.btn{display:block;text-align:center}
+.fee,.sp,.set,.say{padding:68px 0}.card,.sp .g,.inc,.tent{grid-template-columns:minmax(0,1fr)}.card .q,.card .r{padding:28px 22px}.inc{gap:14px}.inc ul{columns:1}.sp .g{gap:30px}
+.rail figure,.rail figure:nth-child(1){width:270px}.rail img{height:380px}.tent{gap:22px}.tent>div{gap:22px}.end .btn{margin:14px 20px 0}
+}
+@media(prefers-reduced-motion:reduce){.sheet{transition:none}html{scroll-behavior:auto}}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="vw"><button class="vee" id="v" aria-expanded="false" aria-controls="sh">Menu</button></div>
+<nav class="sheet" id="sh" aria-label="Menu"><a href="#fee">Booking fee</a><a href="#sp">The garden</a><a href="#set">Setups</a><a href="#end">Visit us</a></nav>
+<header class="hero" id="top">
+<svg class="leaf x" viewBox="0 0 310 230" aria-hidden="true"><path d="M0 18c90 6 160 26 220 8 34-10 58-18 90-18M40 20c20 40 12 90 34 130M120 34c8 40-8 70 8 120M200 30c4 26-4 40 6 70" fill="none" stroke="#5d7a3e" stroke-width="3"/><g fill="#6f9448"><ellipse cx="58" cy="60" rx="17" ry="8" transform="rotate(50 58 60)"/><ellipse cx="38" cy="88" rx="17" ry="8" transform="rotate(-30 38 88)"/><ellipse cx="78" cy="116" rx="17" ry="8" transform="rotate(40 78 116)"/><ellipse cx="60" cy="150" rx="17" ry="8" transform="rotate(-40 60 150)"/><ellipse cx="138" cy="70" rx="17" ry="8" transform="rotate(30 138 70)"/><ellipse cx="108" cy="98" rx="17" ry="8" transform="rotate(-40 108 98)"/><ellipse cx="140" cy="130" rx="17" ry="8" transform="rotate(44 140 130)"/><ellipse cx="90" cy="30" rx="17" ry="8"/><ellipse cx="170" cy="36" rx="17" ry="8" transform="rotate(20 170 36)"/><ellipse cx="216" cy="62" rx="17" ry="8" transform="rotate(50 216 62)"/><ellipse cx="192" cy="88" rx="17" ry="8" transform="rotate(-40 192 88)"/></g><g fill="#c9438c"><circle cx="66" cy="164" r="8"/><circle cx="80" cy="158" r="8"/><circle cx="74" cy="172" r="8"/><circle cx="126" cy="158" r="8"/><circle cx="138" cy="154" r="8"/><circle cx="206" cy="104" r="7"/><circle cx="216" cy="98" r="7"/><circle cx="20" cy="26" r="8"/><circle cx="30" cy="34" r="8"/></g></svg>
+<svg class="leaf r" viewBox="0 0 310 230" aria-hidden="true"><path d="M0 18c90 6 160 26 220 8 34-10 58-18 90-18M40 20c20 40 12 90 34 130M120 34c8 40-8 70 8 120" fill="none" stroke="#5d7a3e" stroke-width="3"/><g fill="#6f9448"><ellipse cx="58" cy="60" rx="17" ry="8" transform="rotate(50 58 60)"/><ellipse cx="38" cy="88" rx="17" ry="8" transform="rotate(-30 38 88)"/><ellipse cx="78" cy="116" rx="17" ry="8" transform="rotate(40 78 116)"/><ellipse cx="138" cy="70" rx="17" ry="8" transform="rotate(30 138 70)"/><ellipse cx="108" cy="98" rx="17" ry="8" transform="rotate(-40 108 98)"/><ellipse cx="140" cy="130" rx="17" ry="8" transform="rotate(44 140 130)"/><ellipse cx="170" cy="36" rx="17" ry="8" transform="rotate(20 170 36)"/></g><g fill="#c9438c"><circle cx="74" cy="158" r="8"/><circle cx="84" cy="150" r="8"/><circle cx="128" cy="156" r="8"/><circle cx="20" cy="26" r="8"/></g></svg>
+<div class="g"><div class="l"><img class="logo" src="img/logo.png" alt="Velvet Green" width="580" height="490"><h1 class="a">Celebrate <span class="sr">under the sky at The Velvet Green</span></h1></div><div class="m"><img class="ph" src="img/aisle.jpg" alt="Aisle, chandeliers and gold drapes set up for a ceremony at The Velvet Green" width="746" height="1012" fetchpriority="high"></div><div class="rr"><span class="b" aria-hidden="true"><em>under the sky</em></span><p>An outdoor event garden with an open-air pergola in East Legon, for up to 400 guests.</p><a class="btn" href="#fee">Check your date</a></div></div></header>
+<main>
+<section class="fee" id="fee"><div class="w"><h2>What will <em>your day</em> cost?</h2>
+<form class="card" id="f" novalidate><div class="q"><label>Date of your event<input type="date" id="dt"></label><label for="g">Guests <output id="go" for="g">100</output><input type="range" id="g" min="20" max="400" step="10" value="100"></label><div class="ch" id="ch" aria-hidden="true"></div></div>
+<div class="r" aria-live="polite"><p id="day">Booking fee</p><div class="n" id="n">Pick a date</div><p id="dep"></p><p class="nt" id="nt">From the 2026 rate card, for a 24-hour rental.</p><p class="er" id="er" role="alert"></p><button class="btn">Ask if this date is free</button></div></form></div></section>
+<section class="sp" id="sp"><div class="w"><h2>Two spaces, <em>one garden</em></h2><div class="g"><figure><img src="img/garden.jpg" alt="Banquet tables on the lawn under a white canopy with chandeliers" width="746" height="569" loading="lazy"><figcaption><b>The Garden</b>300 guests, banquet style</figcaption></figure><figure><img src="img/ceremony.jpg" alt="White chairs under the vine-covered pergola" width="746" height="426" loading="lazy"><figcaption><b>The Pergola</b>100 guests, theatre style</figcaption></figure></div>
+<div class="inc"><h3>Included in the fee</h3><ul><li>Guest changing room</li><li>Standby generator</li><li>Ladies, gents and wheelchair-accessible washrooms</li><li>Washroom attendant</li><li>Security and parking attendant</li><li>Cleaning before and after</li><li>Food preparation and storage space</li><li>Bar and grill area</li></ul></div></div></section>
+<section class="set" id="set"><div class="w"><h2>Set it up <em>your way</em></h2></div><div class="rail" tabindex="0" aria-label="Photos of setups"><figure><img src="img/pink.jpg" alt="Pink drapes and a chandelier over the lawn" width="746" height="1012" loading="lazy"></figure><figure><img src="img/table.jpg" alt="Pink tables and hanging bulbs under the pergola" width="746" height="1012" loading="lazy"></figure><figure><img src="img/frames.jpg" alt="Welcome sign and flower shelves on the lawn" width="746" height="1012" loading="lazy"></figure><figure><img src="img/pergola.jpg" alt="The empty pergola with bougainvillea, looking onto the lawn" width="746" height="1349" loading="lazy"></figure></div></section>
+<section class="say"><div class="w"><h2>From <em>our guests</em></h2><div class="tent"><blockquote><p>“Need to host a party and impress your guests … Velvet Green is your place of choice”</p><footer>Vincent Amanor-Boadu</footer></blockquote><div><blockquote><p>“Beautiful space. Great for all important events”</p><footer>Maame Akua</footer></blockquote><blockquote><p>“Very serene atmosphere especially for weddings”</p><footer>Paa Kwesi Garbrah</footer></blockquote></div></div><p>Google reviews. Rated 4.5 from 211 reviews, November 2026.</p></div></section>
+<section class="end" id="end"><div class="row" aria-hidden="true"></div><div class="w"><h2>Come and see the garden</h2><a class="num" href="tel:+233208113333">020 811 3333</a><p>10 E.D. Sowa Avenue, East Legon, Accra</p><p>Please call before you visit.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Velvet+Green+Garden+E+D+Sowa+Avenue+Accra" target="_blank" rel="noopener">Get directions</a><a class="btn s" href="https://www.instagram.com/velvetgreengarden/" target="_blank" rel="noopener">See more on Instagram</a></div></section>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},C='<svg viewBox="0 0 24 34"><path d="M7 2h10v16H7zM5 18h14M7 18v14M17 18v14"/></svg>';
+$('ch').innerHTML=Array(17).join(C);
+function menu(o){$('sh').classList.toggle('o',o);$('v').setAttribute('aria-expanded',o);$('v').textContent=o?'Close':'Menu'}
+$('v').onclick=function(){menu(!$('sh').classList.contains('o'))};$('sh').addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});addEventListener('keydown',function(e){if(e.key=='Escape')menu(false)});
+var D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+var now=new Date(),iso=function(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)};$('dt').min=iso(now);
+function cm(n){return String(n).replace(/\B(?=(\d{3})+$)/g,',')}
+function quote(){var p=$('dt').value.split('-'),g=+$('g').value;if(p.length<3||!$('dt').value)return null;var d=new Date(+p[0],p[1]-1,+p[2]);
+ var t=g<60?0:g<70?1:g<80?2:g<90?3:g<100?4:5,late=d.getDay()>=4;return{d:d,g:g,past:$('dt').value<iso(now),fee:(late?15000:10000)+t*1000,dep:d.getMonth()==11?4000:2000,txt:D[d.getDay()]+', '+d.getDate()+' '+M[d.getMonth()]+' '+d.getFullYear(),next:d.getFullYear()!=2026}}
+function draw(){var g=+$('g').value,k=Math.max(1,Math.round(g/25));$('go').textContent=g;[].forEach.call($('ch').children,function(s,i){s.classList.toggle('on',i<k)});$('er').textContent='';
+ var q=quote();if(!q||q.past){$('day').textContent='Booking fee';$('n').textContent='Pick a date';$('dep').textContent='';$('nt').textContent='From the 2026 rate card, for a 24-hour rental.';if(q&&q.past)$('er').textContent='That date has passed. Please pick another.';return}
+ $('day').textContent=q.txt;$('n').textContent='GH₵'+cm(q.fee);$('dep').textContent='+ GH₵'+cm(q.dep)+' refundable deposit';$('nt').textContent=q.next?'From the 2026 rate card, as a guide. We will confirm the fee for '+q.d.getFullYear()+'.':'From the 2026 rate card, for a 24-hour rental.'}
+$('dt').addEventListener('input',draw);$('dt').addEventListener('change',draw);$('g').addEventListener('input',draw);draw();
+$('f').addEventListener('submit',function(e){e.preventDefault();var q=quote();if(!q){$('er').textContent='Please choose a date first.';$('dt').focus();return}if(q.past){draw();return}
+ var m='Hello Velvet Green. Is '+q.txt+' free? I am expecting about '+q.g+' guests. The rate card shows GH₵'+cm(q.fee)+' plus GH₵'+cm(q.dep)+' refundable deposit'+(q.next?', please confirm for '+q.d.getFullYear():'')+'.';
+ window.__last=m;window.open('https://wa.me/233208113333?text='+encodeURIComponent(m),'_blank','noopener')});
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/velvetgreen-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
