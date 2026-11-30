@@ -19,7 +19,8 @@ em{font-family:Parisienne,cursive;font-style:normal;font-weight:400;color:#8a643
 .w{width:min(1140px,100% - 40px);margin:auto}
 /* the V of the logo hangs from the top and opens the menu */
 .vee{position:fixed;top:0;left:50%;margin-left:-50px;width:100px;height:84px;z-index:20;border:0;padding:0 0 26px;cursor:pointer;background:linear-gradient(#0c4024,#0c4024) 0 0/100% 100%;clip-path:polygon(0 0,100% 0,50% 100%);color:#f6dcb0;font:400 14px Questrial,sans-serif;letter-spacing:.06em}
-.vw{position:fixed;top:0;left:0;right:0;z-index:20;height:0;filter:drop-shadow(0 0 1px #f0c78c) drop-shadow(0 0 2px #f0c78c) drop-shadow(0 4px 6px #0008)}.vee:focus-visible{outline:0;color:#fff;text-decoration:underline}
+.vw{position:fixed;top:0;left:0;right:0;z-index:20;height:0;filter:drop-shadow(0 0 1px #f0c78c) drop-shadow(0 0 2px #f0c78c) drop-shadow(0 4px 6px #0008)}.vee{transition:transform .25s;transform-origin:50% 0}.sm .vee{transform:scale(.62)}.fee,.sp,.set{scroll-margin-top:-20px}
+.vee:focus-visible{outline:0;color:#fff;text-decoration:underline}
 .sheet{position:fixed;inset:0;z-index:15;background:repeating-linear-gradient(90deg,#0c4024 0 26px,#0a371f 38px,#114d2c 64px,#0c4024 76px);color:#fff;display:grid;place-content:center;gap:14px;text-align:center;transform:translateY(-101%);visibility:hidden;transition:transform .45s,visibility .45s}
 .sheet.o{transform:none;visibility:visible}.sheet a{font-size:34px;text-decoration:none;padding:6px 20px}.sheet a:hover{color:var(--lg)}
 /* hero: one tall photo in the middle, the sentence on both sides */
@@ -107,6 +108,7 @@ function quote(){var p=$('dt').value.split('-'),g=+$('g').value;if(p.length<3||!
 function draw(){var g=+$('g').value,k=Math.max(1,Math.round(g/25));$('go').textContent=g;[].forEach.call($('ch').children,function(s,i){s.classList.toggle('on',i<k)});$('er').textContent='';
  var q=quote();if(!q||q.past){$('day').textContent='Booking fee';$('n').textContent='Pick a date';$('dep').textContent='';$('nt').textContent='From the 2026 rate card, for a 24-hour rental.';if(q&&q.past)$('er').textContent='That date has passed. Please pick another.';return}
  $('day').textContent=q.txt;$('n').textContent='GH₵'+cm(q.fee);$('dep').textContent='+ GH₵'+cm(q.dep)+' refundable deposit';$('nt').textContent=q.next?'From the 2026 rate card, as a guide. We will confirm the fee for '+q.d.getFullYear()+'.':'From the 2026 rate card, for a 24-hour rental.'}
+function sm(){document.querySelector('.vw').classList.toggle('sm',scrollY>160&&!$('sh').classList.contains('o'))}addEventListener('scroll',sm,{passive:true});$('v').addEventListener('click',sm);sm();
 $('dt').addEventListener('input',draw);$('dt').addEventListener('change',draw);$('g').addEventListener('input',draw);draw();
 $('f').addEventListener('submit',function(e){e.preventDefault();var q=quote();if(!q){$('er').textContent='Please choose a date first.';$('dt').focus();return}if(q.past){draw();return}
  var m='Hello Velvet Green. Is '+q.txt+' free? I am expecting about '+q.g+' guests. The rate card shows GH₵'+cm(q.fee)+' plus GH₵'+cm(q.dep)+' refundable deposit'+(q.next?', please confirm for '+q.d.getFullYear():'')+'.';
